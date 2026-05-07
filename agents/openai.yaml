@@ -1,0 +1,6 @@
+interface:
+  display_name: "Zebra Movies Analysis"
+  short_description: "Raw zebra/movie ROI discovery and plotting"
+  default_prompt: "Use $zebra-movies-analysis to locate the experiment, inspect Suite2p ROIs and mean images, and explain a WavEn-style zebra movie analysis or demo recipe."
+policy:
+  allow_implicit_invocation: true
